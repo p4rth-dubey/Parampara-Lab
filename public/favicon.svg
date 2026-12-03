@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4332" />
+      <stop offset="100%" stop-color="#2D6A4F" />
+    </linearGradient>
+    <linearGradient id="sprout" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="50%" stop-color="#52B788" />
+      <stop offset="100%" stop-color="#74C69D" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <!-- Earth ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="#D97706" stroke-width="6" stroke-dasharray="16 10" opacity="0.6"/>
+  <!-- Soil base mound -->
+  <path d="M120 380 Q 256 320 392 380 Q 256 420 120 380 Z" fill="#B45309" opacity="0.9"/>
+  <path d="M140 375 Q 256 330 372 375 Q 256 400 140 375 Z" fill="#78350F"/>
+  <!-- Clay Matka / Pot -->
+  <ellipse cx="256" cy="350" rx="90" ry="60" fill="#9A3412"/>
+  <path d="M210 290 Q 256 280 302 290 L 320 330 Q 256 350 192 330 Z" fill="#C2410C"/>
+  <rect x="226" y="275" width="60" height="15" rx="6" fill="#EA580C"/>
+  <!-- Growing Sprout -->
+  <path d="M256 275 Q 256 160 210 110 Q 280 140 256 275 Z" fill="#52B788"/>
+  <path d="M256 220 Q 290 150 350 140 Q 320 200 256 220 Z" fill="#74C69D"/>
+  <circle cx="256" cy="100" r="14" fill="#FBBF24"/>
+  <!-- Sun rays / wisdom sparkle -->
+  <path d="M256 50 L 256 75 M 205 70 L 220 88 M 307 70 L 292 88" stroke="#FBBF24" stroke-width="6" stroke-linecap="round"/>
+</svg>
